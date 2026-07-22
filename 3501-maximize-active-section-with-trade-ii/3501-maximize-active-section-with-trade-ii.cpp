@@ -117,24 +117,3 @@ public:
         return ans;
     }
 };
-
-/*
-this question needs revision! didn't solve fully on my own
-mainly its only the start and end zero runs that will be clipped
-the constraint that we tread even a substring as augmented by 1's makes life
-easy.
-
-will need to use sparse table / segtree
-
-SparseTable:
-
-- preprocessed ds for range min/max queries
-O(nlogn) preprocessing
-dp[i][j] = result (min/max) over the range [i, i + 2^j - 1]
-dp[i][j] = min(dp[i][j-1], dp[i + 2^(j-1)][j-1])
-we do need idempotent operations
-
-i think sqrt decomposition may be slower but closer to my thought process and
-previous soln with run_lengths
-
-*/
